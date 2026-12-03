@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#004181">
+  <title>Transferência Externa em Águas Claras | UNIEURO</title>
+  <meta name="description" content="Transfira seu curso para o UNIEURO Águas Claras. Para quem estuda em outra instituição ou trancou há até 2 anos. Faça seu pré-cadastro.">
+  <meta property="og:title" content="Transferência Externa | UNIEURO Águas Claras">
+  <meta property="og:description" content="Continue sua graduação no UNIEURO Águas Claras. Faça seu pré-cadastro para a transferência externa.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="/assets/favicon/favicon-32x32.png" type="image/png">
+  <script id="tracking-head">
+  // Mesmo rastreamento da LP principal (index.html): ao mudar um, revise o outro.
+  // Atribuição: guarda UTMs e IDs de clique (Google/Meta) para enviar junto com o lead.
+  (function () {
+    var chaves = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "gbraid", "wbraid", "fbclid"];
+    var params = new URLSearchParams(window.location.search);
+    var atribuicao = {};
+    try { atribuicao = JSON.parse(localStorage.getItem("unieuro_atribuicao") || "{}"); } catch (_) {}
+    var nova = {};
+    chaves.forEach(function (chave) {
+      var valor = params.get(chave);
+      if (valor) nova[chave] = valor;
+    });
+    if (Object.keys(nova).length) {
+      nova.landing_page = window.location.href;
+      nova.capturado_em = new Date().toISOString();
+      atribuicao = nova;
+      try { localStorage.setItem("unieuro_atribuicao", JSON.stringify(nova)); } catch (_) {}
+    }
+    window.__unieuroAtribuicao = atribuicao;
+  })();
+
+  // Consent Mode v2: negado até a escolha no banner (a escolha é a mesma da LP principal).
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  (function () {
+    var escolha = null;
+    try { escolha = localStorage.getItem("unieuro_cookies"); } catch (_) {}
+    window.__cookiesEscolha = escolha;
+    gtag("consent", "default", {
+      ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",
+      analytics_storage: "denied", wait_for_update: 500
+    });
+    // Mantém o gclid na URL entre páginas mesmo sem cookies, para a atribuição não se perder.
+    gtag("set", "url_passthrough", true);
+    if (escolha === "all") {
+      gtag("consent", "update", {
+        ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted"
+      });
+    }
+  })();
+
+  // GTM, Pixel e Clarity. Desenvolvimento local fica sem telemetria externa.
+  (function () {
+    window.iniciarClarity = function () {};
+    if (["localhost", "127.0.0.1", "::1", "[::1]"].indexOf(window.location.hostname) !== -1 || window.location.protocol === "file:") return;
+
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NJ3XR4DP');
+
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('consent', window.__cookiesEscolha === 'all' ? 'grant' : 'revoke');
+    fbq('init', '1624374258784284');
+    fbq('track', 'PageView');
+
+    // Clarity usa cookies próprios: só carrega depois de "Aceitar todos".
+    window.iniciarClarity = function () {
+      if (window.__clarityIniciado) return;
+      window.__clarityIniciado = true;
+      setTimeout(function () {
+        (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);
+          t.async=1;
+          t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];
+          y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "wqlh8jst6p");
+      }, 2000);
+    };
+    if (window.__cookiesEscolha === "all") window.addEventListener("load", window.iniciarClarity);
+  })();
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1624374258784284&ev=PageView&noscript=1" alt=""></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
+  <link rel="stylesheet" href="/transferencia-externa/styles.css">
+  <script src="/transferencia-externa/script.js" defer></script>
+  <script src="/assets/js/engajamento.js" data-nome="Transferência Externa UNIEURO Águas Claras" data-curso="Transferência Externa" data-categoria="Transferência" data-campus="aguas-claras" defer></script>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJ3XR4DP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <img src="/assets/logo-header-332.webp" alt="UNIEURO" width="166" height="35">
+      <button type="button" class="button header-cta" data-inscricao="Cabeçalho">Quero me transferir</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Transferência externa · Águas Claras</p>
+          <h1>Continue sua graduação no <em>UNIEURO Águas Claras</em></h1>
+          <p class="hero-sub">Para quem estuda em outra instituição ou trancou a matrícula há até 2 anos. Comece pelo pré-cadastro, sem anexar nenhum documento aqui.</p>
+          <div class="hero-benefit">
+            <strong>Abono de até 3 disciplinas de adaptação</strong>
+            <span>Exclusivo para alunos transferidos. Vale para dependência por adaptação curricular, exceto se cursada como disciplina de férias.</span>
+          </div>
+        </div>
+
+        <div class="form-card" id="pre-cadastro">
+          <h2>Faça seu pré-cadastro</h2>
+          <p class="form-lead">Etapa 1 de 2: preencha seus dados para seguir para a inscrição completa.</p>
+          <form data-form="Formulário do topo" novalidate>
+            <label for="nome-topo">Nome completo *</label>
+            <input id="nome-topo" name="nome" type="text" autocomplete="name" autocapitalize="words" placeholder="Seu nome">
+            <p class="field-error" id="nome-topo-erro" role="alert"></p>
+            <label for="whatsapp-topo">WhatsApp com DDD *</label>
+            <input id="whatsapp-topo" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="15" placeholder="(61) 99999-9999">
+            <p class="field-error" id="whatsapp-topo-erro" role="alert"></p>
+            <label for="cpf-topo">CPF *</label>
+            <input id="cpf-topo" name="cpf" type="text" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="000.000.000-00">
+            <p class="field-error" id="cpf-topo-erro" role="alert"></p>
+            <button type="submit" class="button button-block">Quero me transferir</button>
+            <p class="form-status" role="status" tabindex="-1" hidden></p>
+            <a class="portal-link" href="https://portal.apprbs.com.br/unieuro-grad" hidden>Continuar no portal</a>
+            <p class="lgpd">Ao enviar, você autoriza o UNIEURO a usar seus dados para contato sobre a sua inscrição, conforme a LGPD.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="title">A transferência é <em>para você?</em></h2>
+        <div class="cards two">
+          <article class="card"><h3>Você está estudando em outra instituição</h3><p>Tem vínculo no último período letivo e quer continuar o curso em Águas Claras.</p></article>
+          <article class="card"><h3>Você trancou a matrícula</h3><p>O trancamento tem até 2 anos e você quer voltar a estudar sem deixar sua trajetória para trás.</p></article>
+        </div>
+        <p class="section-note">Tem medo de perder o que já cursou? É para isso que existe o aproveitamento de estudos: suas disciplinas anteriores são analisadas antes da matrícula.</p>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container">
+        <h2 class="title">Como funciona <em>na prática</em></h2>
+        <ol class="steps">
+          <li><h3>Pré-cadastro e inscrição</h3><p>Você preenche nome, WhatsApp e CPF aqui e segue para a inscrição completa.</p></li>
+          <li><h3>Envio dos documentos</h3><p>Na inscrição, fora desta página, você anexa os documentos da instituição de origem.</p></li>
+          <li><h3>Aproveitamento de estudos</h3><p>O requerimento de vaga de transferência é aberto e suas disciplinas são analisadas.</p></li>
+          <li><h3>Resultado e matrícula</h3><p>Você recebe o aproveitamento e faz a matrícula presencialmente.</p></li>
+        </ol>
+        <div class="center"><button type="button" class="button" data-inscricao="Como funciona">Quero me transferir</button></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container docs-grid">
+        <div>
+          <h2 class="title left">Já pode ir <em>separando</em></h2>
+          <p>Você <strong>não precisa de nenhum documento para o pré-cadastro</strong>. Eles serão pedidos na etapa de inscrição.</p>
+        </div>
+        <ul class="doc-list">
+          <li><strong>Declaração de vínculo</strong><span>Da instituição de origem, do último período letivo ou com trancamento de até 2 anos.</span></li>
+          <li><strong>Histórico acadêmico</strong><span>Se você passou por mais de uma instituição, o histórico de todas elas.</span></li>
+          <li><strong>Ementas ou planos de ensino</strong><span>Conteúdo programático das disciplinas cursadas, de todas as instituições.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-blue">
+      <div class="container benefit">
+        <p class="benefit-number" aria-hidden="true">3</p>
+        <div>
+          <h2>Abono de até 3 disciplinas de adaptação</h2>
+          <p>Exclusivamente para alunos transferidos, o UNIEURO abona o valor de até 3 disciplinas em dependência por adaptação curricular.</p>
+          <p class="condition"><strong>Condição (Art. 6º):</strong> o abono não vale para disciplinas cursadas como disciplinas de férias.</p>
+          <button type="button" class="button" data-inscricao="Abono">Quero me transferir</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container">
+        <h2 class="title">Cursos no campus <em>Águas Claras</em></h2>
+        <ul class="course-list">
+          <li>Administração</li><li>Arquitetura e Urbanismo</li><li>Bacharelado em IA</li><li>Biomedicina</li>
+          <li>Ciências Contábeis</li><li>CST em ADS</li><li>CST em Recursos Humanos</li><li>Direito</li>
+          <li>Educação Física</li><li>Enfermagem</li><li>Farmácia</li><li>Fisioterapia</li>
+          <li>Nutrição</li><li>Odontologia</li><li>Psicologia</li><li>Sistemas de Informação</li>
+        </ul>
+        <p class="section-note small">Transferência sujeita à disponibilidade de vagas, ao formato de oferta de cada curso e ao edital vigente.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container why-grid">
+        <img src="/assets/menina-840.webp" alt="Estudante em um espaço de estudo do UNIEURO" width="840" height="1260" loading="lazy" decoding="async">
+        <div>
+          <h2 class="title left">Por que terminar o curso <em>no UNIEURO</em></h2>
+          <ul class="proof">
+            <li><strong>Desde 1998</strong><span>Centro Universitário Euro-Americano no ensino superior do Distrito Federal.</span></li>
+            <li><strong>IGC 4 no MEC</strong><span>Em todas as avaliações desde 2014.</span></li>
+            <li><strong>Campus Águas Claras</strong><span>Av. Castanheiras, nº 3700, Águas Claras, DF.</span></li>
+          </ul>
+          <button type="button" class="button" data-inscricao="Por que o UNIEURO">Quero me transferir</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container narrow">
+        <h2 class="title">Dúvidas <em>frequentes</em></h2>
+        <details><summary>Preciso enviar documentos agora?</summary><p>Não. Aqui você só faz o pré-cadastro com nome, WhatsApp e CPF. Os documentos são anexados na etapa de inscrição.</p></details>
+        <details><summary>Tranquei a faculdade. Posso pedir transferência?</summary><p>Sim, se o trancamento tiver até 2 anos.</p></details>
+        <details><summary>Vou aproveitar todas as disciplinas que já cursei?</summary><p>Depende da análise. O aproveitamento considera o histórico e o conteúdo programático de cada disciplina.</p></details>
+        <details><summary>Quanto tempo leva o aproveitamento de estudos?</summary><p>O prazo previsto em edital é de até 15 dias.</p></details>
+        <details><summary>Estudei em mais de uma instituição. E agora?</summary><p>Reúna o histórico e as ementas de todas as instituições em que você cursou disciplinas.</p></details>
+        <details><summary>O abono vale para qualquer disciplina?</summary><p>Não. Vale para até 3 disciplinas em dependência por adaptação curricular, desde que não sejam cursadas como disciplinas de férias.</p></details>
+        <details><summary>A matrícula é on-line?</summary><p>A matrícula é presencial, depois que você recebe o aproveitamento de estudos.</p></details>
+        <p class="section-note">Ainda tem dúvida? <a href="https://wa.me/556134455891?text=Oi%2C%20tenho%20d%C3%BAvidas%20sobre%20a%20transfer%C3%AAncia%20externa%20em%20%C3%81guas%20Claras." target="_blank" rel="noopener noreferrer">Fale com a gente no WhatsApp</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-blue final">
+      <div class="container narrow">
+        <h2>Traga sua trajetória para o UNIEURO Águas Claras</h2>
+        <p>O primeiro passo leva só três campos.</p>
+        <button type="button" class="button" data-inscricao="Final">Quero me transferir</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <img src="/assets/logo3.webp" alt="UNIEURO" width="70" height="66" loading="lazy">
+      <p><strong>Centro Universitário Euro-Americano</strong><br>Campus Águas Claras: Av. Castanheiras, nº 3700, Águas Claras, DF</p>
+      <p>Transferência sujeita à análise documental, à disponibilidade de vagas, ao edital e às normas institucionais.</p>
+      <p>&copy; 2026 UNIEURO. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" hidden><button type="button" class="button button-block" data-inscricao="Barra mobile">Quero me transferir</button></div>
+
+  <dialog id="inscricao" aria-labelledby="dialog-title">
+    <button type="button" class="dialog-close" aria-label="Fechar">&times;</button>
+    <div class="form-card">
+      <h2 id="dialog-title">Faça seu pré-cadastro</h2>
+      <p class="form-lead">Etapa 1 de 2: preencha seus dados para seguir para a inscrição completa.</p>
+      <form data-form="Pop-up" novalidate>
+        <label for="nome-modal">Nome completo *</label>
+        <input id="nome-modal" name="nome" type="text" autocomplete="name" autocapitalize="words" placeholder="Seu nome">
+        <p class="field-error" id="nome-modal-erro" role="alert"></p>
+        <label for="whatsapp-modal">WhatsApp com DDD *</label>
+        <input id="whatsapp-modal" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="15" placeholder="(61) 99999-9999">
+        <p class="field-error" id="whatsapp-modal-erro" role="alert"></p>
+        <label for="cpf-modal">CPF *</label>
+        <input id="cpf-modal" name="cpf" type="text" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="000.000.000-00">
+        <p class="field-error" id="cpf-modal-erro" role="alert"></p>
+        <button type="submit" class="button button-block">Quero me transferir</button>
+        <p class="form-status" role="status" tabindex="-1" hidden></p>
+        <a class="portal-link" href="https://portal.apprbs.com.br/unieuro-grad" hidden>Continuar no portal</a>
+        <p class="lgpd">Ao enviar, você autoriza o UNIEURO a usar seus dados para contato sobre a sua inscrição, conforme a LGPD.</p>
+      </form>
+    </div>
+  </dialog>
+
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Preferências de cookies" hidden>
+    <p>Usamos cookies para entender como o site é usado e melhorar sua experiência. Você pode aceitar todos ou só os essenciais.</p>
+    <div>
+      <button type="button" class="cookie-todos" data-cookies="all">Aceitar todos</button>
+      <button type="button" class="cookie-essenciais" data-cookies="essential">Apenas essenciais</button>
+    </div>
+  </div>
+</body>
+</html>

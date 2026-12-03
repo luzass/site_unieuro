@@ -1,11 +1,11 @@
-/* Engajamento de leitura, igual nas 3 LPs (/, /medicina, /psicologia).
+/* Engajamento de leitura, igual nas LPs (/, /medicina, /psicologia, /transferencia-externa).
  * view_content: a pessoa chega a 50% da página (base da janela no meio do documento).
  * super_view_content: soma 30 s de leitura dentro da metade de baixo (>= 50%), com a aba visível.
  * Cada evento dispara uma vez por visita. Vai para GTM (GA4/Google Ads), Meta Pixel e Clarity. */
 (function () {
   'use strict';
   var cfg = (document.currentScript && document.currentScript.dataset) || {};
-  var base = { content_name: cfg.nome || document.title, content_category: cfg.categoria || 'Vestibular', curso: cfg.curso || '', campus: 'asa-sul', origem: 'engajamento' };
+  var base = { content_name: cfg.nome || document.title, content_category: cfg.categoria || 'Vestibular', curso: cfg.curso || '', campus: cfg.campus || 'asa-sul', origem: 'engajamento' };
   var LIMITE = 0.5;
   var SEGUNDOS = 30;
   var viu = false;
