@@ -29,9 +29,6 @@ img { max-width: 100%; }
 .hero h1 { font-size: clamp(2.1rem, 5.2vw, 3.9rem); font-weight: 900; font-stretch: 110%; letter-spacing: -.01em; text-shadow: 0 6px 20px rgba(0, 0, 0, .4); }
 .hero h1 em { display: block; font-style: normal; color: var(--dourado-claro); }
 .hero-sub { margin-top: 1.1rem; font-size: 1.1rem; max-width: 34rem; }
-.hero-benefit { margin-top: 1.5rem; max-width: 34rem; padding: 1rem 1.15rem; border-left: 4px solid var(--dourado); border-radius: .35rem; background: rgba(255, 255, 255, .94); color: var(--azul); }
-.hero-benefit strong { display: block; font-size: 1.05rem; line-height: 1.3; }
-.hero-benefit span { display: block; margin-top: .35rem; font-size: .82rem; color: var(--texto); line-height: 1.45; }
 
 .form-card { position: relative; overflow: hidden; background: #fff; color: var(--texto); border-radius: 1rem; padding: 1.75rem 1.25rem; box-shadow: 0 32px 64px -24px rgba(0, 20, 45, .6); }
 .form-card::before { content: ""; position: absolute; inset: 0 0 auto; height: 6px; background: linear-gradient(90deg, var(--azul), var(--dourado), var(--vermelho)); }
@@ -76,10 +73,6 @@ form .button { margin-top: 1.1rem; }
 .proof { margin-bottom: 1.75rem; }
 .why-grid img { width: 100%; height: 420px; object-fit: cover; object-position: center 55%; border-radius: .5rem; border-left: 4px solid var(--dourado); }
 
-.benefit { display: grid; gap: 1rem; align-items: center; }
-.benefit-number { font-size: 9rem; line-height: 1; font-weight: 900; color: var(--dourado-claro); text-align: center; }
-.benefit h2 { font-size: clamp(1.75rem, 3.8vw, 2.75rem); margin-bottom: 1rem; }
-.condition { margin: 1.25rem 0 1.75rem; padding: .9rem 1.1rem; border: 1px solid rgba(224, 193, 90, .5); border-radius: .5rem; background: var(--azul-escuro); font-size: .9rem; }
 
 .course-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
 .course-list li { display: flex; align-items: center; padding: .85rem .9rem; border-radius: .5rem; background: #fff; border: 1px solid rgba(0, 65, 129, .12); color: var(--azul); font-weight: 700; font-size: .9rem; line-height: 1.3; }
@@ -117,8 +110,6 @@ body.modal-open { overflow: hidden; }
   .cards.two, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .docs-grid, .why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4rem; }
   .why-grid img { height: 560px; }
-  .benefit { grid-template-columns: 14rem 1fr; gap: 3rem; }
-  .benefit-number { font-size: 15rem; }
   .course-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .mobile-cta { display: none; }
   .cookie-banner { inset: auto auto 1.5rem 1.5rem; }
