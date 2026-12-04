@@ -29,6 +29,9 @@ img { max-width: 100%; }
 .hero h1 { font-size: clamp(2.1rem, 5.2vw, 3.9rem); font-weight: 900; font-stretch: 110%; letter-spacing: -.01em; text-shadow: 0 6px 20px rgba(0, 0, 0, .4); }
 .hero h1 em { display: block; font-style: normal; color: var(--dourado-claro); }
 .hero-sub { margin-top: 1.1rem; font-size: 1.1rem; max-width: 34rem; }
+.hero-note { margin-top: 1.5rem; max-width: 34rem; padding: 1rem 1.15rem; border-left: 4px solid var(--dourado); border-radius: .35rem; background: rgba(255, 255, 255, .94); color: var(--azul); }
+.hero-note strong { display: block; font-size: 1.05rem; line-height: 1.3; }
+.hero-note span { display: block; margin-top: .35rem; font-size: .875rem; color: var(--texto); line-height: 1.45; }
 
 .form-card { position: relative; overflow: hidden; background: #fff; color: var(--texto); border-radius: 1rem; padding: 1.75rem 1.25rem; box-shadow: 0 32px 64px -24px rgba(0, 20, 45, .6); }
 .form-card::before { content: ""; position: absolute; inset: 0 0 auto; height: 6px; background: linear-gradient(90deg, var(--azul), var(--dourado), var(--vermelho)); }
