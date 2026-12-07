@@ -76,7 +76,7 @@
     return a.fbclid ? `fb.1.${Date.parse(a.capturado_em) || Date.now()}.${a.fbclid}` : '';
   }
 
-  // Dispara a conversão no Pixel, Clarity e GTM (Google Ads/GA4). Resolve quando o GTM terminou
+  // Dispara a conversão no GTM (Pixel, Google Ads e GA4) e no Clarity. Resolve quando o GTM terminou
   // e o Pixel teve tempo de enviar (mínimo 400 ms), com limite de 1,5 s. Nunca rejeita.
   function registrarConversao(dados, eventId) {
     return new Promise(resolve => {
@@ -85,14 +85,6 @@
       const tentar = () => { if (gtmPronto && pixelPronto) resolve(); };
       setTimeout(() => { pixelPronto = true; tentar(); }, 400);
       setTimeout(resolve, 1500);
-      try {
-        if (typeof window.fbq === 'function') {
-          // Sem segundo fbq('init'): reinicializar o mesmo Pixel com dados de usuário fazia o Meta descartar o Lead.
-          window.fbq('track', 'Lead', {
-            content_name: 'Transferência Externa Águas Claras', content_category: 'Transferência', origem: dados.origem, value: 1, currency: 'BRL'
-          }, { eventID: eventId });
-        }
-      } catch (_) { /* Analytics não bloqueia a continuidade. */ }
       try {
         if (typeof window.clarity === 'function') {
           window.clarity('set', 'origem', dados.origem);
@@ -229,12 +221,11 @@
     }).observe(document.getElementById('pre-cadastro'));
   }
 
-  // Cliques no WhatsApp viram evento para GTM (GA4/Google Ads) e Meta, como na LP principal.
+  // Cliques no WhatsApp viram evento para o GTM, que envia GA4, Google Ads e o Contact do Meta.
   document.addEventListener('click', event => {
     const link = event.target.closest('a[href*="wa.me"]');
     if (!link) return;
     track('whatsapp_click', { link_url: link.href });
-    try { if (typeof window.fbq === 'function') window.fbq('track', 'Contact'); } catch (_) { /* Analytics não bloqueia o contato. */ }
   });
 
   // Banner de cookies: mesma chave e mesmo comportamento da LP principal.
@@ -250,7 +241,6 @@
       window.__cookiesEscolha = escolha;
       const estado = ok ? 'granted' : 'denied';
       window.gtag('consent', 'update', { ad_storage: estado, ad_user_data: estado, ad_personalization: estado, analytics_storage: estado });
-      if (typeof window.fbq === 'function') window.fbq('consent', ok ? 'grant' : 'revoke');
       if (ok) window.iniciarClarity();
       window.dataLayer.push({ event: 'cookie_consent', consentimento: escolha });
       banner.hidden = true;

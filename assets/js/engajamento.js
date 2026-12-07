@@ -25,7 +25,7 @@
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(Object.assign({ event: evento, event_id: id, scroll_pct: Math.round(profundidade() * 100) }, base));
     try {
-      if (typeof window.fbq === 'function') {
+      if (cfg.pixel !== 'gtm' && typeof window.fbq === 'function') { // data-pixel="gtm": o GTM envia o Pixel
         var params = { content_name: base.content_name, content_category: base.content_category };
         window.fbq(customMeta ? 'trackCustom' : 'track', eventoMeta, params, { eventID: id });
       }

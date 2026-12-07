@@ -53,7 +53,7 @@
     }
   })();
 
-  // GTM, Pixel e Clarity. Desenvolvimento local fica sem telemetria externa.
+  // GTM e Clarity (o Pixel entra pelo GTM). Desenvolvimento local fica sem telemetria externa.
   (function () {
     window.iniciarClarity = function () {};
     if (["localhost", "127.0.0.1", "::1", "[::1]"].indexOf(window.location.hostname) !== -1 || window.location.protocol === "file:") return;
@@ -64,17 +64,7 @@
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-NJ3XR4DP');
 
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('consent', window.__cookiesEscolha === 'all' ? 'grant' : 'revoke');
-    fbq('init', '1624374258784284');
-    fbq('track', 'PageView');
+    // Meta Pixel desta página é instalado pelo GTM (tags "Meta Pixel - Transferencia - ..."); não reinserir fbq aqui.
 
     // Clarity usa cookies próprios: só carrega depois de "Aceitar todos".
     window.iniciarClarity = function () {
@@ -94,13 +84,12 @@
     if (window.__cookiesEscolha === "all") window.addEventListener("load", window.iniciarClarity);
   })();
   </script>
-  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1624374258784284&ev=PageView&noscript=1" alt=""></noscript>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
   <link rel="stylesheet" href="/transferencia-externa/styles.css">
   <script src="/transferencia-externa/script.js" defer></script>
-  <script src="/assets/js/engajamento.js" data-nome="Transferência Externa UNIEURO Águas Claras" data-curso="Transferência Externa" data-categoria="Transferência" data-campus="aguas-claras" defer></script>
+  <script src="/assets/js/engajamento.js" data-nome="Transferência Externa UNIEURO Águas Claras" data-curso="Transferência Externa" data-categoria="Transferência" data-campus="aguas-claras" data-pixel="gtm" defer></script>
 </head>
 <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJ3XR4DP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
