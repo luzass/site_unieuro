@@ -50,14 +50,14 @@ async function submit(ok) {
   return { calls, redirects, pixels, events: window.dataLayer.map(e => e.event) };
 }
 
-test('envio confirmado usa o webhook da página principal, conta um Lead e segue ao portal', async () => {
+test('envio confirmado usa o webhook da página principal, dispara lead_submit uma vez e segue ao portal', async () => {
   const r = await submit(true);
   assert.equal(r.calls[0].url, 'https://casa-oceano-n8n.cj1us3.easypanel.host/webhook/inscr_vest_euro_2026');
   assert.equal(r.calls[0].body.campanha, 'Transferência Externa Águas Claras');
   assert.equal(r.calls[0].body.whatsapp_limpo, '61999999999');
   assert.equal(r.calls[0].body.conversao_unica, true);
-  assert.equal(r.pixels.filter(p => p[1] === 'Lead').length, 1);
-  assert.ok(r.events.includes('lead_submit'));
+  assert.equal(r.pixels.length, 0); // O Pixel sai só pelo GTM; o código da página não chama fbq.
+  assert.equal(r.events.filter(e => e === 'lead_submit').length, 1);
   assert.deepEqual(r.redirects, ['https://portal.apprbs.com.br/unieuro-grad']);
 });
 
